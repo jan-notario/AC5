@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #vermell {
+        background-color: red;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    #blau {
+        background-color: blue;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    #verd {
+        background-color: green;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    #taronja {
+        background-color: orange;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    #groc {
+        background-color: yellow;
+        padding: 10px;
+        margin: 5px;
+    }
+
+    #lila {
+        background-color: purple;
+        padding: 10px;
+        margin: 5px;
+    }
+</style>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        img.onclick = function () {
+            vermell.innerHTML = parseInt(vermell.innerHTML) + 1;
+        };
+
+        img.addEventListener("contextmenu", function (e) {
+            e.preventDefault();
+            blau.innerHTML = parseInt(blau.innerHTML) + 1;
+        });
+
+        img.onmouseover = function () {
+            verd.innerHTML = parseInt(verd.innerHTML) + 1
+        }
+
+        document.addEventListener("keydown", function () {
+            taronja.innerHTML = parseInt(taronja.innerHTML) + 1;
+        });
+
+        document.addEventListener("keydown", function () {
+            document.getkey = event.key;
+            groc.innerHTML = document.getkey;
+        });
+        document.addEventListener("keydown", function () {
+            if (document.getkey === "g") {
+                lila.innerHTML = parseInt(lila.innerHTML) + 1;
+            }
+        });
+    });
+</script>
+
+<body>
+    <img src="img/boton.jpg" id="img">
+    <br>
+    <span id="vermell">0</span>
+    <span id="blau">0</span>
+    <span id="verd">0</span>
+    <span id="taronja">0</span>
+    <span id="groc">~</span>
+    <span id="lila">0</span>
+</body>
+
+</html>
